@@ -10,7 +10,7 @@ Every project folder is a ready-to-open Arduino sketch with its own README: what
 
 These projects span about six years of work, from 2020 to 2026, built for university courses, term projects, and my own learning.
 
-Most of the original source files and photos from those years were not kept. **The ideas, designs, and hardware are mine, and I built and ran every one of these projects. The code in this repository is a fresh rewrite of each project**, recreated from its original concept and documented properly so that each one can be rebuilt and understood today.
+Most of the original source files and photos from those years were not kept. **The designs, and hardware are mine, and I built and ran every one of these projects. The code in this repository is a fresh rewrite of each project**, recreated from its original concept and documented properly so that each one can be rebuilt and understood today.
 
 That means:
 - The pin choices and wiring tables describe a clean, reproducible version of each build. They may differ in small details from the original circuits.
